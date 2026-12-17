@@ -216,7 +216,7 @@ Başka bilgisayarda açtığınızda yazılar kaydı mı?
 
 ---
 
-## � Gerçek Dünya Sistem Gereksinimleri
+## • Gerçek Dünya Sistem Gereksinimleri
 
 Articulate'in resmi sitesinde yazanlar minimumdur. Ancak sahada (savaş alanında) o özellikler yetmez. İşte bir "Developer" için önerilenler:
 
